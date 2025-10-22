@@ -1,0 +1,164 @@
+{
+    "structured": [
+        {
+            "Date": "2025-09-18",
+            "Open": 511.489990234375,
+            "High": 513.0700073242188,
+            "Low": 507.6600036621094,
+            "Close": 508.45001220703125,
+            "Volume": 18913700,
+            "Return": -0.003078265245401113,
+            "Volatility": 0.011703294503266605,
+            "SMA_5": 510.5539978027344,
+            "SMA_10": 504.5760009765625,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-19",
+            "Open": 510.55999755859375,
+            "High": 519.2999877929688,
+            "Low": 510.30999755859375,
+            "Close": 517.9299926757812,
+            "Volume": 52474100,
+            "Return": 0.01864486230927631,
+            "Volatility": 0.01199026441870246,
+            "SMA_5": 512.1599975585938,
+            "SMA_10": 506.86900024414064,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-22",
+            "Open": 515.5900268554688,
+            "High": 517.739990234375,
+            "Low": 512.5399780273438,
+            "Close": 514.4500122070312,
+            "Volume": 20009300,
+            "Return": -0.0067190170833154594,
+            "Volatility": 0.011788770651254688,
+            "SMA_5": 511.9780029296875,
+            "SMA_10": 508.49400024414064,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-23",
+            "Open": 513.7999877929688,
+            "High": 514.5900268554688,
+            "Low": 507.30999755859375,
+            "Close": 509.2300109863281,
+            "Volume": 19799600,
+            "Return": -0.010146760806378219,
+            "Volatility": 0.011278701196799194,
+            "SMA_5": 512.0160034179687,
+            "SMA_10": 509.5760009765625,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-24",
+            "Open": 510.3800048828125,
+            "High": 512.47998046875,
+            "Low": 506.9200134277344,
+            "Close": 510.1499938964844,
+            "Volume": 13533700,
+            "Return": 0.0018066156556137969,
+            "Volatility": 0.011274095473545383,
+            "SMA_5": 512.0420043945312,
+            "SMA_10": 510.5540008544922,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-25",
+            "Open": 508.29998779296875,
+            "High": 510.010009765625,
+            "Low": 505.0400085449219,
+            "Close": 507.0299987792969,
+            "Volume": 15786500,
+            "Return": -0.0061158387817614734,
+            "Volatility": 0.011566328930524212,
+            "SMA_5": 511.75800170898435,
+            "SMA_10": 511.1559997558594,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-26",
+            "Open": 510.05999755859375,
+            "High": 513.9400024414062,
+            "Low": 506.6199951171875,
+            "Close": 511.4599914550781,
+            "Volume": 16213100,
+            "Return": 0.00873714116807034,
+            "Volatility": 0.007651255678507538,
+            "SMA_5": 510.46400146484376,
+            "SMA_10": 511.31199951171874,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-29",
+            "Open": 511.5,
+            "High": 516.8499755859375,
+            "Low": 508.8800048828125,
+            "Close": 514.5999755859375,
+            "Volume": 17617800,
+            "Return": 0.006139256605245391,
+            "Volatility": 0.008025223624451112,
+            "SMA_5": 510.493994140625,
+            "SMA_10": 511.2359985351562,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-30",
+            "Open": 513.239990234375,
+            "High": 518.1599731445312,
+            "Low": 509.6600036621094,
+            "Close": 517.9500122070312,
+            "Volume": 19712400,
+            "Return": 0.006509982083227506,
+            "Volatility": 0.005889598074412412,
+            "SMA_5": 512.2379943847657,
+            "SMA_10": 512.1269989013672,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-10-01",
+            "Open": 514.7999877929688,
+            "High": 520.510009765625,
+            "Low": 511.69000244140625,
+            "Close": 519.7100219726562,
+            "Volume": 22615900,
+            "Return": 0.0033980301653540046,
+            "Volatility": 0.005823550393860486,
+            "SMA_5": 514.15,
+            "SMA_10": 513.0960021972656,
+            "News": "Is the AI bubble about to burst? Think again, say these analysts: Despite fears of an imminent crash in AI stocks, infrastructure spending is set to hit new heights in the coming years, according to analysts at firms including Citigroup and Jefferies (JEF). Boosted by hyperscalers like Microsoft (MSFT), Meta (META) and Apple (AAPL), AI spending could reach $2.8 Trillion by 2029. For more live coverage of markets watch the full episode of Market Sunrise and head to Yahoo Finance. | Microsoft Partners with Nvidia as Cloud and AI Drive Strong Performance: Microsoft Corporation (NASDAQ:MSFT) is one of the 12 Set-It-and-Forget-It Stocks to Buy Now. The company announces collaboration with Nvidia amid strong performance from its cloud and AI platforms. On July 30, 2025, in its earnings release for Q4 2025, Microsoft Corporation (NASDAQ:MSFT) reported an 18% year-over-year growth in its revenue, reaching $76.4 billion. The growth […] | Lyft CEO on the time Bill Gates told him he was making ‘the stupidest decision I’ve ever heard anyone made’: The year was 1996, and Gates called his star employee into his office. \"You mean to tell me you're leaving this company for some tiny, little internet bookstore?\""
+        }
+    ],
+    "unstructured": {
+        "2025-09-18": [],
+        "2025-09-19": [],
+        "2025-09-22": [],
+        "2025-09-23": [],
+        "2025-09-24": [],
+        "2025-09-25": [],
+        "2025-09-26": [],
+        "2025-09-29": [],
+        "2025-09-30": [],
+        "2025-10-01": [
+            {
+                "title": "Is the AI bubble about to burst? Think again, say these analysts",
+                "summary": "Despite fears of an imminent crash in AI stocks, infrastructure spending is set to hit new heights in the coming years, according to analysts at firms including Citigroup and Jefferies (JEF). Boosted by hyperscalers like Microsoft (MSFT), Meta (META) and Apple (AAPL), AI spending could reach $2.8 Trillion by 2029. For more live coverage of markets watch the full episode of Market Sunrise and head to Yahoo Finance."
+            },
+            {
+                "title": "Microsoft Partners with Nvidia as Cloud and AI Drive Strong Performance",
+                "summary": "Microsoft Corporation (NASDAQ:MSFT) is one of the 12 Set-It-and-Forget-It Stocks to Buy Now. The company announces collaboration with Nvidia amid strong performance from its cloud and AI platforms. On July 30, 2025, in its earnings release for Q4 2025, Microsoft Corporation (NASDAQ:MSFT) reported an 18% year-over-year growth in its revenue, reaching $76.4 billion. The growth […]"
+            },
+            {
+                "title": "Lyft CEO on the time Bill Gates told him he was making ‘the stupidest decision I’ve ever heard anyone made’",
+                "summary": "The year was 1996, and Gates called his star employee into his office. \"You mean to tell me you're leaving this company for some tiny, little internet bookstore?\""
+            }
+        ]
+    },
+    "metadata": {
+        "exchange": "NASDAQ",
+        "symbol": "MSFT",
+        "fetched_on": "2025-10-02 16:04:08"
+    }
+}

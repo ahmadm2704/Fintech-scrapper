@@ -1,0 +1,35 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.17.48.115:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 691-138-080
+127.0.0.1 - - [22/Oct/2025 14:06:05] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:09:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:09:40] "GET /api/history?symbol=AAPL&days=120 HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:09:41] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [22/Oct/2025 14:09:44] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:09:48] "GET /api/history?symbol=MSFT&days=120 HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:09:52] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:10:02] "GET /api/history?symbol=GOOGL&days=120 HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:10:04] "POST /api/predict HTTP/1.1" 200 -
+ * Detected change in 'D:\\Semester 7\\NLP\\Assignments\\A1\\FinTech_Assignment\\start.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 691-138-080
+ * Detected change in 'D:\\Semester 7\\NLP\\Assignments\\A1\\FinTech_Assignment\\test_pipeline.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 691-138-080
+127.0.0.1 - - [22/Oct/2025 14:17:36] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:17:44] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:17:48] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:18:02] "POST /api/backtest HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:29:10] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:29:53] "POST /api/backtest HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:29:59] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:29:59] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:29:59] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [22/Oct/2025 14:37:01] "POST /api/predict HTTP/1.1" 200 -

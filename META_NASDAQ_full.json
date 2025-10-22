@@ -1,0 +1,160 @@
+{
+    "structured": [
+        {
+            "Date": "2025-09-18",
+            "Open": 780.223417654285,
+            "High": 788.2480310412486,
+            "Low": 772.8383872533639,
+            "Close": 779.7237548828125,
+            "Volume": 10955000,
+            "Return": 0.0058397785844446215,
+            "Volatility": 0.00847667222718803,
+            "SMA_5": 770.53193359375,
+            "SMA_10": 762.3444580078125,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-19",
+            "Open": 785.8895354575697,
+            "High": 790.2665859871321,
+            "Low": 768.6711767678263,
+            "Close": 777.85498046875,
+            "Volume": 23696800,
+            "Return": -0.002396713454425159,
+            "Volatility": 0.009653528843911283,
+            "SMA_5": 775.0868530273438,
+            "SMA_10": 764.9357055664062,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-22",
+            "Open": 781.8499755859375,
+            "High": 785.72998046875,
+            "Low": 764.469970703125,
+            "Close": 765.1599731445312,
+            "Volume": 11706900,
+            "Return": -0.01632053228812458,
+            "Volatility": 0.012972186022589201,
+            "SMA_5": 775.2820068359375,
+            "SMA_10": 766.2724487304688,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-23",
+            "Open": 769.25,
+            "High": 770.5999755859375,
+            "Low": 751.0700073242188,
+            "Close": 755.4000244140625,
+            "Volume": 10872600,
+            "Return": -0.012755435559911543,
+            "Volatility": 0.00878223654910846,
+            "SMA_5": 770.6671020507813,
+            "SMA_10": 765.2940979003906,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-24",
+            "Open": 757.5,
+            "High": 761.1099853515625,
+            "Low": 752.530029296875,
+            "Close": 760.6599731445312,
+            "Volume": 8828200,
+            "Return": 0.006963130209783452,
+            "Volatility": 0.01057923982388735,
+            "SMA_5": 767.7597412109375,
+            "SMA_10": 766.2128173828125,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-25",
+            "Open": 753.4500122070312,
+            "High": 756.77001953125,
+            "Low": 744.5499877929688,
+            "Close": 748.9099731445312,
+            "Volume": 10591100,
+            "Return": -0.015447112264138307,
+            "Volatility": 0.010032405197293166,
+            "SMA_5": 761.5969848632812,
+            "SMA_10": 766.0644592285156,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-26",
+            "Open": 750.0,
+            "High": 751.9299926757812,
+            "Low": 737.3499755859375,
+            "Close": 743.75,
+            "Volume": 9696300,
+            "Return": -0.0068899778739298645,
+            "Volatility": 0.009597811591051355,
+            "SMA_5": 754.7759887695313,
+            "SMA_10": 764.9314208984375,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-29",
+            "Open": 748.719970703125,
+            "High": 750.780029296875,
+            "Low": 739.1500244140625,
+            "Close": 743.4000244140625,
+            "Volume": 9246800,
+            "Return": -0.00047055540966389753,
+            "Volatility": 0.009136484213951659,
+            "SMA_5": 750.4239990234375,
+            "SMA_10": 762.8530029296875,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-30",
+            "Open": 742.25,
+            "High": 742.969970703125,
+            "Low": 726.2999877929688,
+            "Close": 734.3800048828125,
+            "Volume": 16226800,
+            "Return": -0.012133466821391936,
+            "Volatility": 0.009020243858680336,
+            "SMA_5": 746.2199951171875,
+            "SMA_10": 758.4435485839844,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-10-01",
+            "Open": 721.489990234375,
+            "High": 721.8499755859375,
+            "Low": 710.2000122070312,
+            "Close": 717.3400268554688,
+            "Volume": 20373300,
+            "Return": -0.023203216201485355,
+            "Volatility": 0.008598897676606498,
+            "SMA_5": 737.556005859375,
+            "SMA_10": 752.6578735351562,
+            "News": "Is the AI bubble about to burst? Think again, say these analysts: Despite fears of an imminent crash in AI stocks, infrastructure spending is set to hit new heights in the coming years, according to analysts at firms including Citigroup and Jefferies (JEF). Boosted by hyperscalers like Microsoft (MSFT), Meta (META) and Apple (AAPL), AI spending could reach $2.8 Trillion by 2029. For more live coverage of markets watch the full episode of Market Sunrise and head to Yahoo Finance. | Podcast: U.S. Stocks Climb After Government Shuts Down: Pharmaceutical companies rally on the TrumpRx announcement. Plus: Meta Platforms will monitor users' chatbot conversations to create targeted advertising. 🎧Listen: Katherine Sullivan hosts the WSJ's Minute Briefing podcast."
+        }
+    ],
+    "unstructured": {
+        "2025-09-18": [],
+        "2025-09-19": [],
+        "2025-09-22": [],
+        "2025-09-23": [],
+        "2025-09-24": [],
+        "2025-09-25": [],
+        "2025-09-26": [],
+        "2025-09-29": [],
+        "2025-09-30": [],
+        "2025-10-01": [
+            {
+                "title": "Is the AI bubble about to burst? Think again, say these analysts",
+                "summary": "Despite fears of an imminent crash in AI stocks, infrastructure spending is set to hit new heights in the coming years, according to analysts at firms including Citigroup and Jefferies (JEF). Boosted by hyperscalers like Microsoft (MSFT), Meta (META) and Apple (AAPL), AI spending could reach $2.8 Trillion by 2029. For more live coverage of markets watch the full episode of Market Sunrise and head to Yahoo Finance."
+            },
+            {
+                "title": "Podcast: U.S. Stocks Climb After Government Shuts Down",
+                "summary": "Pharmaceutical companies rally on the TrumpRx announcement. Plus: Meta Platforms will monitor users' chatbot conversations to create targeted advertising. 🎧Listen: Katherine Sullivan hosts the WSJ's Minute Briefing podcast."
+            }
+        ]
+    },
+    "metadata": {
+        "exchange": "NASDAQ",
+        "symbol": "META",
+        "fetched_on": "2025-10-02 16:04:17"
+    }
+}

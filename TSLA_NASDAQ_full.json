@@ -1,0 +1,160 @@
+{
+    "structured": [
+        {
+            "Date": "2025-09-18",
+            "Open": 428.8699951171875,
+            "High": 432.2200012207031,
+            "Low": 416.55999755859375,
+            "Close": 416.8500061035156,
+            "Volume": 90454500,
+            "Return": -0.021157139806429193,
+            "Volatility": 0.03476607160836383,
+            "SMA_5": 414.06199951171874,
+            "SMA_10": 383.11199951171875,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-19",
+            "Open": 421.82000732421875,
+            "High": 429.4700012207031,
+            "Low": 421.7200012207031,
+            "Close": 426.07000732421875,
+            "Volume": 93131000,
+            "Return": 0.022118270566640064,
+            "Volatility": 0.022263220455220997,
+            "SMA_5": 420.08800048828124,
+            "SMA_10": 390.63500061035154,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-22",
+            "Open": 431.1099853515625,
+            "High": 444.9800109863281,
+            "Low": 429.1300048828125,
+            "Close": 434.2099914550781,
+            "Volume": 97108800,
+            "Return": 0.019104804353584193,
+            "Volatility": 0.019488901851081486,
+            "SMA_5": 424.9219970703125,
+            "SMA_10": 399.41600036621094,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-23",
+            "Open": 439.8800048828125,
+            "High": 440.9700012207031,
+            "Low": 423.7200012207031,
+            "Close": 425.8500061035156,
+            "Volume": 83422700,
+            "Return": -0.019253323313789705,
+            "Volatility": 0.02091668575128362,
+            "SMA_5": 425.76799926757815,
+            "SMA_10": 407.3040008544922,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-24",
+            "Open": 429.8299865722656,
+            "High": 444.2099914550781,
+            "Low": 429.0299987792969,
+            "Close": 442.7900085449219,
+            "Volume": 93133600,
+            "Return": 0.03977927016229388,
+            "Volatility": 0.02704337545526839,
+            "SMA_5": 429.15400390625,
+            "SMA_10": 416.8040008544922,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-25",
+            "Open": 435.239990234375,
+            "High": 435.3500061035156,
+            "Low": 419.0799865722656,
+            "Close": 423.3900146484375,
+            "Volume": 96746400,
+            "Return": -0.04381307961359793,
+            "Volatility": 0.03414139194785027,
+            "SMA_5": 430.4620056152344,
+            "SMA_10": 422.2620025634766,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-26",
+            "Open": 428.29998779296875,
+            "High": 440.4700012207031,
+            "Low": 421.0199890136719,
+            "Close": 440.3999938964844,
+            "Volume": 101628200,
+            "Return": 0.0401756741055197,
+            "Volatility": 0.03739198072738827,
+            "SMA_5": 433.3280029296875,
+            "SMA_10": 426.7080017089844,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-29",
+            "Open": 444.3500061035156,
+            "High": 450.9800109863281,
+            "Low": 439.5,
+            "Close": 443.2099914550781,
+            "Volume": 79491500,
+            "Return": 0.00638055766924972,
+            "Volatility": 0.036807515709283756,
+            "SMA_5": 435.1280029296875,
+            "SMA_10": 430.025,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-30",
+            "Open": 441.5199890136719,
+            "High": 445.0,
+            "Low": 433.1199951171875,
+            "Close": 444.7200012207031,
+            "Volume": 74358000,
+            "Return": 0.0034069849388267404,
+            "Volatility": 0.03444734402663025,
+            "SMA_5": 438.902001953125,
+            "SMA_10": 432.3350006103516,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-10-01",
+            "Open": 443.79998779296875,
+            "High": 462.2900085449219,
+            "Low": 440.75,
+            "Close": 459.4599914550781,
+            "Volume": 97617000,
+            "Return": 0.033144428390707636,
+            "Volatility": 0.03307465175754116,
+            "SMA_5": 442.2359985351562,
+            "SMA_10": 435.69500122070315,
+            "News": "Tesla deliveries, Fedspeak, mortgage rates: What to Watch: Market Domination Overtime host Josh Lipton previews several of the biggest stories to come tomorrow, Thursday, October 2, including what the expiring EV tax credit could mean for Tesla (TSLA) sales as it publishes quarterly deliveries, fresh commentary out from top Federal Reserve officials, and the latest print on mortgage rates. To watch more expert insights and analysis on the latest market action, check out more&nbsp;Market Domination Overtime. | Ford sales surge 8.2% in Q3, led by trucks and EVs: Ford’s US sales surged in the third quarter, led by its trucks and electrified vehicles. Ford said it was the seventh consecutive month of sales gains for the automaker."
+        }
+    ],
+    "unstructured": {
+        "2025-09-18": [],
+        "2025-09-19": [],
+        "2025-09-22": [],
+        "2025-09-23": [],
+        "2025-09-24": [],
+        "2025-09-25": [],
+        "2025-09-26": [],
+        "2025-09-29": [],
+        "2025-09-30": [],
+        "2025-10-01": [
+            {
+                "title": "Tesla deliveries, Fedspeak, mortgage rates: What to Watch",
+                "summary": "Market Domination Overtime host Josh Lipton previews several of the biggest stories to come tomorrow, Thursday, October 2, including what the expiring EV tax credit could mean for Tesla (TSLA) sales as it publishes quarterly deliveries, fresh commentary out from top Federal Reserve officials, and the latest print on mortgage rates. To watch more expert insights and analysis on the latest market action, check out more&nbsp;Market Domination Overtime."
+            },
+            {
+                "title": "Ford sales surge 8.2% in Q3, led by trucks and EVs",
+                "summary": "Ford’s US sales surged in the third quarter, led by its trucks and electrified vehicles. Ford said it was the seventh consecutive month of sales gains for the automaker."
+            }
+        ]
+    },
+    "metadata": {
+        "exchange": "NASDAQ",
+        "symbol": "TSLA",
+        "fetched_on": "2025-10-02 16:04:12"
+    }
+}

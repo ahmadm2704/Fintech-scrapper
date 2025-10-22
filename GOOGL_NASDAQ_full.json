@@ -1,0 +1,168 @@
+{
+    "structured": [
+        {
+            "Date": "2025-09-18",
+            "Open": 251.67999267578125,
+            "High": 253.99000549316406,
+            "Low": 249.8000030517578,
+            "Close": 252.02999877929688,
+            "Volume": 31239500,
+            "Return": 0.010018835459584041,
+            "Volatility": 0.020586775200532464,
+            "SMA_5": 249.0260009765625,
+            "SMA_10": 243.31300048828126,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-19",
+            "Open": 253.25,
+            "High": 256.0,
+            "Low": 251.80999755859375,
+            "Close": 254.72000122070312,
+            "Volume": 55571400,
+            "Return": 0.010673342278439968,
+            "Volatility": 0.020112909769453093,
+            "SMA_5": 251.81000061035155,
+            "SMA_10": 245.30599975585938,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-22",
+            "Open": 254.42999267578125,
+            "High": 255.77999877929688,
+            "Low": 250.3000030517578,
+            "Close": 252.52999877929688,
+            "Volume": 32290500,
+            "Return": -0.008597685422860546,
+            "Volatility": 0.009091513270866778,
+            "SMA_5": 251.99400024414064,
+            "SMA_10": 247.15500030517578,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-23",
+            "Open": 253.0399932861328,
+            "High": 254.36000061035156,
+            "Low": 250.47999572753906,
+            "Close": 251.66000366210938,
+            "Volume": 26628000,
+            "Return": -0.0034451159125369335,
+            "Volatility": 0.009236781620211444,
+            "SMA_5": 252.09400024414063,
+            "SMA_10": 248.35800018310547,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-24",
+            "Open": 251.66000366210938,
+            "High": 252.35000610351562,
+            "Low": 246.44000244140625,
+            "Close": 247.13999938964844,
+            "Volume": 28201000,
+            "Return": -0.01796075739762648,
+            "Volatility": 0.012301775895473615,
+            "SMA_5": 251.61600036621093,
+            "SMA_10": 249.15500030517578,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-25",
+            "Open": 244.39999389648438,
+            "High": 246.49000549316406,
+            "Low": 240.74000549316406,
+            "Close": 245.7899932861328,
+            "Volume": 31020400,
+            "Return": -0.005462515605930585,
+            "Volatility": 0.010358586101763056,
+            "SMA_5": 250.3679992675781,
+            "SMA_10": 249.6970001220703,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-26",
+            "Open": 247.07000732421875,
+            "High": 249.4199981689453,
+            "Low": 245.97000122070312,
+            "Close": 246.5399932861328,
+            "Volume": 18503200,
+            "Return": 0.0030513854122893314,
+            "Volatility": 0.007703658913376033,
+            "SMA_5": 248.73199768066405,
+            "SMA_10": 250.2709991455078,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-29",
+            "Open": 247.85000610351562,
+            "High": 251.14999389648438,
+            "Low": 242.77000427246094,
+            "Close": 244.0500030517578,
+            "Volume": 32505800,
+            "Return": -0.010099741632933035,
+            "Volatility": 0.007834910984569234,
+            "SMA_5": 247.03599853515624,
+            "SMA_10": 249.51499938964844,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-30",
+            "Open": 242.80999755859375,
+            "High": 243.2899932861328,
+            "Low": 239.25,
+            "Close": 243.10000610351562,
+            "Volume": 34724300,
+            "Return": -0.0038926323964876275,
+            "Volatility": 0.007789667975191962,
+            "SMA_5": 245.3239990234375,
+            "SMA_10": 248.70899963378906,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-10-01",
+            "Open": 240.75,
+            "High": 246.3000030517578,
+            "Low": 238.61000061035156,
+            "Close": 244.89999389648438,
+            "Volume": 31635500,
+            "Return": 0.007404309945604481,
+            "Volatility": 0.006980940193617314,
+            "SMA_5": 244.8759979248047,
+            "SMA_10": 248.24599914550782,
+            "News": "Reddit stock falls for second day as references to its content in ChatGPT responses plummet: Reddit stock fell as fresh data showed citations in responses from OpenAI's ChatGPT falling in mid-September. | Is the AI bubble about to burst? Think again, say these analysts: Despite fears of an imminent crash in AI stocks, infrastructure spending is set to hit new heights in the coming years, according to analysts at firms including Citigroup and Jefferies (JEF). Boosted by hyperscalers like Microsoft (MSFT), Meta (META) and Apple (AAPL), AI spending could reach $2.8 Trillion by 2029. For more live coverage of markets watch the full episode of Market Sunrise and head to Yahoo Finance. | Marjorie Taylor Greene Loads Up On Six-Figure Treasury Bill— Diversifies Portfolio With Bitcoin ETF, Tech Stocks: Rep. Marjorie Taylor Greene (R-Ga.) made a significant six-figure investment into a U.S. Treasury Bill in mid-September, anchoring a flurry of trading activity that also saw her purchase shares in popular technology stocks and a Bitcoin ETF. The ..."
+        }
+    ],
+    "unstructured": {
+        "2025-09-18": [],
+        "2025-09-19": [],
+        "2025-09-22": [],
+        "2025-09-23": [],
+        "2025-09-24": [],
+        "2025-09-25": [],
+        "2025-09-26": [],
+        "2025-09-29": [],
+        "2025-09-30": [],
+        "2025-10-01": [
+            {
+                "title": "Reddit stock falls for second day as references to its content in ChatGPT responses plummet",
+                "summary": "Reddit stock fell as fresh data showed citations in responses from OpenAI's ChatGPT falling in mid-September."
+            },
+            {
+                "title": "Is the AI bubble about to burst? Think again, say these analysts",
+                "summary": "Despite fears of an imminent crash in AI stocks, infrastructure spending is set to hit new heights in the coming years, according to analysts at firms including Citigroup and Jefferies (JEF). Boosted by hyperscalers like Microsoft (MSFT), Meta (META) and Apple (AAPL), AI spending could reach $2.8 Trillion by 2029. For more live coverage of markets watch the full episode of Market Sunrise and head to Yahoo Finance."
+            },
+            {
+                "title": "Marjorie Taylor Greene Loads Up On Six-Figure Treasury Bill— Diversifies Portfolio With Bitcoin ETF, Tech Stocks",
+                "summary": "Rep. Marjorie Taylor Greene (R-Ga.) made a significant six-figure investment into a U.S. Treasury Bill in mid-September, anchoring a flurry of trading activity that also saw her purchase shares in popular technology stocks and a Bitcoin ETF. The ..."
+            },
+            {
+                "title": "Apple halts Vision Pro overhaul to focus on AI glasses, Bloomberg News reports",
+                "summary": "The iPhone maker had been preparing a cheaper, lighter variant of its headset, code-named N100, for release in 2027, Bloomberg said.  The $3,499 Vision Pro, launched in February 2024 to heavy fanfare, has struggled to sustain momentum amid a thin slate of mainstream content and competition from cheaper devices such as Meta's Quest.  Apple is working on at least two types of smart glasses, the report said."
+            }
+        ]
+    },
+    "metadata": {
+        "exchange": "NASDAQ",
+        "symbol": "GOOGL",
+        "fetched_on": "2025-10-02 16:04:18"
+    }
+}

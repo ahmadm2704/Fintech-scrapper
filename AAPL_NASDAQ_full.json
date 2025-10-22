@@ -1,0 +1,156 @@
+{
+    "structured": [
+        {
+            "Date": "2025-09-18",
+            "Open": 239.97000122070312,
+            "High": 241.1999969482422,
+            "Low": 236.64999389648438,
+            "Close": 237.8800048828125,
+            "Volume": 44249600,
+            "Return": -0.0046445482440198305,
+            "Volatility": 0.008331481943703346,
+            "SMA_5": 237.1580017089844,
+            "SMA_10": 235.4530014038086,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-19",
+            "Open": 241.22999572753906,
+            "High": 246.3000030517578,
+            "Low": 240.2100067138672,
+            "Close": 245.5,
+            "Volume": 163741300,
+            "Return": 0.03203293660995743,
+            "Volatility": 0.013763652579085536,
+            "SMA_5": 239.44400024414062,
+            "SMA_10": 236.03400115966798,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-22",
+            "Open": 248.3000030517578,
+            "High": 256.6400146484375,
+            "Low": 248.1199951171875,
+            "Close": 256.0799865722656,
+            "Volume": 105517400,
+            "Return": 0.04309566831880085,
+            "Volatility": 0.0204358255168768,
+            "SMA_5": 243.31999816894532,
+            "SMA_10": 237.85399932861327,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-23",
+            "Open": 255.8800048828125,
+            "High": 257.3399963378906,
+            "Low": 253.5800018310547,
+            "Close": 254.42999267578125,
+            "Volume": 60275200,
+            "Return": -0.006443275472520216,
+            "Volatility": 0.02261518989591923,
+            "SMA_5": 246.57599792480468,
+            "SMA_10": 239.86199798583985,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-24",
+            "Open": 255.22000122070312,
+            "High": 255.74000549316406,
+            "Low": 251.0399932861328,
+            "Close": 252.30999755859375,
+            "Volume": 42303700,
+            "Return": -0.008332331793480807,
+            "Volatility": 0.024470261383443066,
+            "SMA_5": 249.23999633789063,
+            "SMA_10": 242.41399841308595,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-25",
+            "Open": 253.2100067138672,
+            "High": 257.1700134277344,
+            "Low": 251.7100067138672,
+            "Close": 256.8699951171875,
+            "Volume": 55202100,
+            "Return": 0.018072995928489766,
+            "Volatility": 0.02286260645305682,
+            "SMA_5": 253.03799438476562,
+            "SMA_10": 245.097998046875,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-26",
+            "Open": 254.10000610351562,
+            "High": 257.6000061035156,
+            "Low": 253.77999877929688,
+            "Close": 255.4600067138672,
+            "Volume": 46076300,
+            "Return": -0.005489112898051984,
+            "Volatility": 0.02230648556867133,
+            "SMA_5": 255.02999572753907,
+            "SMA_10": 247.23699798583985,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-29",
+            "Open": 254.55999755859375,
+            "High": 255.0,
+            "Low": 253.00999450683594,
+            "Close": 254.42999267578125,
+            "Volume": 40127700,
+            "Return": -0.004031997224675621,
+            "Volatility": 0.010911200140532935,
+            "SMA_5": 254.6999969482422,
+            "SMA_10": 249.00999755859374,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-30",
+            "Open": 254.86000061035156,
+            "High": 255.9199981689453,
+            "Low": 253.11000061035156,
+            "Close": 254.6300048828125,
+            "Volume": 37666900,
+            "Return": 0.0007861188255666729,
+            "Volatility": 0.010522167127210108,
+            "SMA_5": 254.73999938964843,
+            "SMA_10": 250.65799865722656,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-10-01",
+            "Open": 255.0399932861328,
+            "High": 258.7900085449219,
+            "Low": 254.92999267578125,
+            "Close": 255.4499969482422,
+            "Volume": 48667300,
+            "Return": 0.003220327729275496,
+            "Volatility": 0.009387048191717809,
+            "SMA_5": 255.3679992675781,
+            "SMA_10": 252.3039978027344,
+            "News": "Is the AI bubble about to burst? Think again, say these analysts: Despite fears of an imminent crash in AI stocks, infrastructure spending is set to hit new heights in the coming years, according to analysts at firms including Citigroup and Jefferies (JEF). Boosted by hyperscalers like Microsoft (MSFT), Meta (META) and Apple (AAPL), AI spending could reach $2.8 Trillion by 2029. For more live coverage of markets watch the full episode of Market Sunrise and head to Yahoo Finance."
+        }
+    ],
+    "unstructured": {
+        "2025-09-18": [],
+        "2025-09-19": [],
+        "2025-09-22": [],
+        "2025-09-23": [],
+        "2025-09-24": [],
+        "2025-09-25": [],
+        "2025-09-26": [],
+        "2025-09-29": [],
+        "2025-09-30": [],
+        "2025-10-01": [
+            {
+                "title": "Is the AI bubble about to burst? Think again, say these analysts",
+                "summary": "Despite fears of an imminent crash in AI stocks, infrastructure spending is set to hit new heights in the coming years, according to analysts at firms including Citigroup and Jefferies (JEF). Boosted by hyperscalers like Microsoft (MSFT), Meta (META) and Apple (AAPL), AI spending could reach $2.8 Trillion by 2029. For more live coverage of markets watch the full episode of Market Sunrise and head to Yahoo Finance."
+            }
+        ]
+    },
+    "metadata": {
+        "exchange": "NASDAQ",
+        "symbol": "AAPL",
+        "fetched_on": "2025-10-02 16:03:55"
+    }
+}

@@ -1,0 +1,193 @@
+{
+    "structured": [
+        {
+            "Date": "2025-09-23",
+            "Open": 112757.4765625,
+            "High": 113351.9140625,
+            "Low": 111535.5703125,
+            "Close": 112014.5,
+            "Volume": 47211853279,
+            "Return": -0.00651013327573835,
+            "Volatility": 0.008755472523221106,
+            "SMA_5": 114295.984375,
+            "SMA_10": 115278.13515625,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-24",
+            "Open": 112007.6640625,
+            "High": 113986.2734375,
+            "Low": 111229.640625,
+            "Close": 113328.6328125,
+            "Volume": 48044595085,
+            "Return": 0.011731809832655538,
+            "Volatility": 0.012276555647556484,
+            "SMA_5": 113823.9390625,
+            "SMA_10": 115070.2328125,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-25",
+            "Open": 113330.1640625,
+            "High": 113541.0859375,
+            "Low": 108713.3984375,
+            "Close": 109049.2890625,
+            "Volume": 75528654284,
+            "Return": -0.03776048156409062,
+            "Volatility": 0.01891220932441106,
+            "SMA_5": 112489.4046875,
+            "SMA_10": 114430.67421875,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-26",
+            "Open": 109041.296875,
+            "High": 110359.1953125,
+            "Low": 108728.9765625,
+            "Close": 109712.828125,
+            "Volume": 57738288949,
+            "Return": 0.0060847628462732395,
+            "Volatility": 0.020382681359096263,
+            "SMA_5": 111370.7515625,
+            "SMA_10": 113717.63828125,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-27",
+            "Open": 109707.140625,
+            "High": 109778.5,
+            "Low": 109144.296875,
+            "Close": 109681.9453125,
+            "Volume": 26308042910,
+            "Return": -0.0002814877077529365,
+            "Volatility": 0.019365026645495293,
+            "SMA_5": 110757.4390625,
+            "SMA_10": 113038.98203125,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-28",
+            "Open": 109681.9453125,
+            "High": 112375.484375,
+            "Low": 109236.9453125,
+            "Close": 112122.640625,
+            "Volume": 33371048505,
+            "Return": 0.02225248016477188,
+            "Volatility": 0.022885278914887244,
+            "SMA_5": 110779.0671875,
+            "SMA_10": 112537.52578125,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-29",
+            "Open": 112117.875,
+            "High": 114473.5703125,
+            "Low": 111589.953125,
+            "Close": 114400.3828125,
+            "Volume": 60000147466,
+            "Return": 0.02031473906432546,
+            "Volatility": 0.02422965416887964,
+            "SMA_5": 110993.4171875,
+            "SMA_10": 112408.678125,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-30",
+            "Open": 114396.5234375,
+            "High": 114836.6171875,
+            "Low": 112740.5625,
+            "Close": 114056.0859375,
+            "Volume": 58986330258,
+            "Return": -0.003009577997342028,
+            "Volatility": 0.011645815599304941,
+            "SMA_5": 111994.7765625,
+            "SMA_10": 112242.090625,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-10-01",
+            "Open": 114057.59375,
+            "High": 118648.9296875,
+            "Low": 113981.3984375,
+            "Close": 118648.9296875,
+            "Volume": 71328680132,
+            "Return": 0.04026829179914837,
+            "Volatility": 0.01784005226908482,
+            "SMA_5": 113781.996875,
+            "SMA_10": 112576.37421875,
+            "News": "Bitcoin climbs above $118,000 as investors pin hopes on 'Uptober' bounce: Bitcoin jumped on Wednesday to kick off 'Uptober' as crypto bulls eye seasonal tailwinds."
+        },
+        {
+            "Date": "2025-10-02",
+            "Open": 118625.8046875,
+            "High": 119451.0703125,
+            "Low": 118416.2890625,
+            "Close": 118674.328125,
+            "Volume": 67214585856,
+            "Return": 0.0002140637725673855,
+            "Volatility": 0.017728649035652966,
+            "SMA_5": 115580.4734375,
+            "SMA_10": 113168.95625,
+            "News": "Swedish Lawmakers Propose National Bitcoin Reserve: The motion submitted by two Sweden Democrats seeks to bring the country in line with moves for Bitcoin reserves in places like the U.S. | Why Bitcoin Could Break Its All-Time High Sooner Than Most Expect: BTC price nears all-time high as ETF inflows surge, sentiment improves, and technicals point to strong bullish momentum. | Prediction: Bitcoin Will Hit $140,000 By the Beginning of 2026: If history is any guide, Bitcoin could soar by 25% or more over the final months of 2025."
+        }
+    ],
+    "unstructured": {
+        "2025-09-23": [],
+        "2025-09-24": [],
+        "2025-09-25": [],
+        "2025-09-26": [],
+        "2025-09-27": [],
+        "2025-09-28": [],
+        "2025-09-29": [],
+        "2025-09-30": [],
+        "2025-10-01": [
+            {
+                "title": "Bitcoin climbs above $118,000 as investors pin hopes on 'Uptober' bounce",
+                "summary": "Bitcoin jumped on Wednesday to kick off 'Uptober' as crypto bulls eye seasonal tailwinds."
+            }
+        ],
+        "2025-10-02": [
+            {
+                "title": "Swedish Lawmakers Propose National Bitcoin Reserve",
+                "summary": "The motion submitted by two Sweden Democrats seeks to bring the country in line with moves for Bitcoin reserves in places like the U.S."
+            },
+            {
+                "title": "Why Bitcoin Could Break Its All-Time High Sooner Than Most Expect",
+                "summary": "BTC price nears all-time high as ETF inflows surge, sentiment improves, and technicals point to strong bullish momentum."
+            },
+            {
+                "title": "Prediction: Bitcoin Will Hit $140,000 By the Beginning of 2026",
+                "summary": "If history is any guide, Bitcoin could soar by 25% or more over the final months of 2025."
+            },
+            {
+                "title": "Bitcoin Jumps Again. Coinbase and Strategy Stocks Are Getting a Boost, Too.",
+                "summary": "Investors are now all-but-certain that the Federal Reserve will cut interest rates in October, which would likely boost cryptos."
+            },
+            {
+                "title": "Bitcoin price hits two-month high amid US shutdown",
+                "summary": "Bitcoin climbed to its highest level in more than two months on Thursday as the US government officially shut down."
+            },
+            {
+                "title": "SPX6900 Surges 30% on Whale Buying — Is Retail FOMO About to Kick In?",
+                "summary": "SPX price breaks out with whale accumulation and rising open interest. Bulls eye $1.46 while bears warn of $1.02."
+            },
+            {
+                "title": "Zacks Investment Ideas feature highlights: JPMorgan, Coinbase, Circle Group, iShares Bitcoin ETF and iShares Ethereum Trust",
+                "summary": "Bitcoin's October surge history, Trump's pro-crypto stance, and Fed rate cuts set the stage for a bullish run ahead."
+            },
+            {
+                "title": "Grayscale Debuts Multi-Crypto ETF. Is It a Buy?",
+                "summary": "The first of many ETFs containing multiple cryptocurrencies is already available."
+            },
+            {
+                "title": "Citi lifts ether outlook, trims bitcoin view as investor flows shift",
+                "summary": "(Reuters) -Citigroup raised its year-end outlook for ether and slightly trimmed its view on bitcoin, citing shifting investor flows and macroeconomic crosscurrents.  Investors are increasingly favouring the yield-generating ether over bitcoin, the world's largest cryptocurrency, which relies solely on price appreciation.  The Wall Street brokerage's target of $133,000 for bitcoin implies a roughly 12% upside from its trading level of $118,747.48, as of 0530 GMT."
+            }
+        ]
+    },
+    "metadata": {
+        "exchange": "N/A",
+        "symbol": "BTC-USD",
+        "fetched_on": "2025-10-02 16:04:10"
+    }
+}

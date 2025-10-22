@@ -1,0 +1,11 @@
+Starting FinTech Forecaster Server...
+Dashboard available at: http://localhost:5000
+API endpoints available at: http://localhost:5000/api/
+ * Serving Flask app 'simple_server'
+ * Debug mode: on
+Starting FinTech Forecaster Server...
+Dashboard available at: http://localhost:5000
+API endpoints available at: http://localhost:5000/api/
+Starting FinTech Forecaster Server...
+Dashboard available at: http://localhost:5000
+API endpoints available at: http://localhost:5000/api/

@@ -1,0 +1,184 @@
+{
+    "structured": [
+        {
+            "Date": "2025-09-18",
+            "Open": 115.16999816894531,
+            "High": 115.3499984741211,
+            "Low": 113.4000015258789,
+            "Close": 113.93000030517578,
+            "Volume": 14628700,
+            "Return": -0.011796344865571018,
+            "Volatility": 0.011708807213052645,
+            "SMA_5": 113.68200073242187,
+            "SMA_10": 112.27800064086914,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-19",
+            "Open": 113.9000015258789,
+            "High": 113.9800033569336,
+            "Low": 112.63999938964844,
+            "Close": 112.81999969482422,
+            "Volume": 38746500,
+            "Return": -0.009742829872538272,
+            "Volatility": 0.013111224058566929,
+            "SMA_5": 113.81399993896484,
+            "SMA_10": 112.6370002746582,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-22",
+            "Open": 112.44999694824219,
+            "High": 112.80000305175781,
+            "Low": 111.55999755859375,
+            "Close": 112.0199966430664,
+            "Volume": 15611500,
+            "Return": -0.00709096839143597,
+            "Volatility": 0.013614564244734253,
+            "SMA_5": 113.74799957275391,
+            "SMA_10": 112.85400009155273,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-23",
+            "Open": 112.72000122070312,
+            "High": 114.75,
+            "Low": 112.4800033569336,
+            "Close": 113.94999694824219,
+            "Volume": 25369100,
+            "Return": 0.017229069478777115,
+            "Volatility": 0.012268808082755687,
+            "SMA_5": 113.60199890136718,
+            "SMA_10": 113.18399963378906,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-24",
+            "Open": 114.56999969482422,
+            "High": 115.76000213623047,
+            "Low": 114.47000122070312,
+            "Close": 114.55999755859375,
+            "Volume": 14756100,
+            "Return": 0.005353230598405645,
+            "Volatility": 0.012273354784533098,
+            "SMA_5": 113.45599822998047,
+            "SMA_10": 113.38999938964844,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-25",
+            "Open": 114.63999938964844,
+            "High": 115.9000015258789,
+            "Low": 114.41000366210938,
+            "Close": 115.58999633789062,
+            "Volume": 15012600,
+            "Return": 0.008990911323737194,
+            "Volatility": 0.011270413769076938,
+            "SMA_5": 113.78799743652344,
+            "SMA_10": 113.73499908447266,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-26",
+            "Open": 115.95999908447266,
+            "High": 118.36000061035156,
+            "Low": 115.91999816894531,
+            "Close": 117.22000122070312,
+            "Volume": 18568900,
+            "Return": 0.014101608568683588,
+            "Volatility": 0.009456860945988408,
+            "SMA_5": 114.66799774169922,
+            "SMA_10": 114.24099884033203,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-29",
+            "Open": 116.05999755859375,
+            "High": 116.5,
+            "Low": 113.66999816894531,
+            "Close": 114.22000122070312,
+            "Volume": 19189300,
+            "Return": -0.02559290196859465,
+            "Volatility": 0.017172141018624895,
+            "SMA_5": 115.10799865722656,
+            "SMA_10": 114.42799911499023,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-30",
+            "Open": 113.3499984741211,
+            "High": 113.48999786376953,
+            "Low": 111.94000244140625,
+            "Close": 112.75,
+            "Volume": 18070400,
+            "Return": -0.012869910742363766,
+            "Volatility": 0.016650164076379922,
+            "SMA_5": 114.86799926757813,
+            "SMA_10": 114.23499908447266,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-10-01",
+            "Open": 112.55999755859375,
+            "High": 113.0199966430664,
+            "Low": 111.29000091552734,
+            "Close": 111.98999786376953,
+            "Volume": 16611500,
+            "Return": -0.006740595443285757,
+            "Volatility": 0.01618626296687147,
+            "SMA_5": 114.35399932861328,
+            "SMA_10": 113.90499877929688,
+            "News": "Exxon to lay off 2,000 workers worldwide as oil prices slide: Exxon Mobil (XOM) is slashing 2,000 jobs across its global workforce, the latest oil giant to announce layoffs as oil prices (CL=F, BZ=F) slide. Wood Mackenzie director of corporate research Neivan Boroujerdi joins Market Catalysts host Julie Hyman to discuss labor trends in the oil industry and what could signal more job cuts to come. To watch more expert insights and analysis on the latest market action, check out more&nbsp;Market Catalysts. | Exxon Mobil cutting 20% of its St. John's workforce amid global restructuring: Layoffs are expected to take place by the end of 2027 | What Dividend Investors Can Learn from Exxon Mobil Corporation’s (XOM) Track Record: Exxon Mobil Corporation (NYSE:XOM) is included among the 12 Best Dividend Aristocrat Stocks to Invest in Right Now. Exxon Mobil Corporation (NYSE:XOM) holds conventional oil and gas interests in close to 20 countries, and its daily production is approximately 1.3 million net oil-equivalent barrels. However, upstream is not just about conventional for them either, having […]"
+        }
+    ],
+    "unstructured": {
+        "2025-09-18": [],
+        "2025-09-19": [],
+        "2025-09-22": [],
+        "2025-09-23": [],
+        "2025-09-24": [],
+        "2025-09-25": [],
+        "2025-09-26": [],
+        "2025-09-29": [],
+        "2025-09-30": [],
+        "2025-10-01": [
+            {
+                "title": "Exxon to lay off 2,000 workers worldwide as oil prices slide",
+                "summary": "Exxon Mobil (XOM) is slashing 2,000 jobs across its global workforce, the latest oil giant to announce layoffs as oil prices (CL=F, BZ=F) slide. Wood Mackenzie director of corporate research Neivan Boroujerdi joins Market Catalysts host Julie Hyman to discuss labor trends in the oil industry and what could signal more job cuts to come. To watch more expert insights and analysis on the latest market action, check out more&nbsp;Market Catalysts."
+            },
+            {
+                "title": "Exxon Mobil cutting 20% of its St. John's workforce amid global restructuring",
+                "summary": "Layoffs are expected to take place by the end of 2027"
+            },
+            {
+                "title": "What Dividend Investors Can Learn from Exxon Mobil Corporation’s (XOM) Track Record",
+                "summary": "Exxon Mobil Corporation (NYSE:XOM) is included among the 12 Best Dividend Aristocrat Stocks to Invest in Right Now. Exxon Mobil Corporation (NYSE:XOM) holds conventional oil and gas interests in close to 20 countries, and its daily production is approximately 1.3 million net oil-equivalent barrels. However, upstream is not just about conventional for them either, having […]"
+            },
+            {
+                "title": "Can Permian Connection Brighten XOM, CVX & COP's Outlook?",
+                "summary": "Permian growth positions Chevron, ExxonMobil and ConocoPhillips for decades of cost-advantaged production and stronger earnings."
+            },
+            {
+                "title": "Berkshire’s Potential Deal for Occidental Chemical Business Would Be a Win for Buffett",
+                "summary": "If the deal happens, it would be the largest for Berkshire since its nearly $13 billion purchase of the insurer Alleghany in 2022."
+            },
+            {
+                "title": "Sector Update: Energy Stocks Lean Lower Premarket Wedneday",
+                "summary": "Energy stocks were leaning lower premarket Wednesday, with the Energy Select Sector SPDR Fund (XLE)"
+            },
+            {
+                "title": "Is Chevron's Lithium Entry a Game-Changer for Its Portfolio?",
+                "summary": "CVX enters lithium with a 125,000-acre Smackover acquisition, aiming to scale production and diversify its energy portfolio."
+            },
+            {
+                "title": "Electroflow promises to make LFP material for 40% less than Chinese producers",
+                "summary": "Electroflow drew inspiration from batteries themselves to develop a new way of producing LFP material for EVs. The process could undercut today's lowest price sources in China."
+            }
+        ]
+    },
+    "metadata": {
+        "exchange": "NYSE",
+        "symbol": "XOM",
+        "fetched_on": "2025-10-02 16:04:20"
+    }
+}

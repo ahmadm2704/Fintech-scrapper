@@ -1,0 +1,172 @@
+{
+    "structured": [
+        {
+            "Date": "2025-09-18",
+            "Open": 232.5,
+            "High": 233.47999572753906,
+            "Low": 228.7899932861328,
+            "Close": 231.22999572753906,
+            "Volume": 37931700,
+            "Return": -0.0016837898189709932,
+            "Volatility": 0.011180524536745003,
+            "SMA_5": 231.29599609375,
+            "SMA_10": 232.31699829101564,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-19",
+            "Open": 232.3699951171875,
+            "High": 234.16000366210938,
+            "Low": 229.6999969482422,
+            "Close": 231.47999572753906,
+            "Volume": 97943200,
+            "Return": 0.0010811746080494622,
+            "Volatility": 0.010041861188642046,
+            "SMA_5": 231.96199645996094,
+            "SMA_10": 232.23199768066405,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-22",
+            "Open": 230.55999755859375,
+            "High": 230.57000732421875,
+            "Low": 227.50999450683594,
+            "Close": 227.6300048828125,
+            "Volume": 45914500,
+            "Return": -0.016632067201427403,
+            "Volatility": 0.010764245371708234,
+            "SMA_5": 231.20199890136718,
+            "SMA_10": 231.41099853515624,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-23",
+            "Open": 227.8300018310547,
+            "High": 227.86000061035156,
+            "Low": 220.07000732421875,
+            "Close": 220.7100067138672,
+            "Volume": 70956200,
+            "Return": -0.030400202172415014,
+            "Volatility": 0.012643131840050378,
+            "SMA_5": 228.53399963378905,
+            "SMA_10": 229.65799865722656,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-24",
+            "Open": 224.14999389648438,
+            "High": 224.55999755859375,
+            "Low": 219.4499969482422,
+            "Close": 220.2100067138672,
+            "Volume": 49509000,
+            "Return": -0.0022654160880354324,
+            "Volatility": 0.01334097210484339,
+            "SMA_5": 226.252001953125,
+            "SMA_10": 228.6459991455078,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-25",
+            "Open": 220.05999755859375,
+            "High": 220.6699981689453,
+            "Low": 216.47000122070312,
+            "Close": 218.14999389648438,
+            "Volume": 52226300,
+            "Return": -0.00935476479077324,
+            "Volatility": 0.012567023001917307,
+            "SMA_5": 223.63600158691406,
+            "SMA_10": 227.46599884033202,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-26",
+            "Open": 219.0800018310547,
+            "High": 221.0500030517578,
+            "Low": 218.02000427246094,
+            "Close": 219.77999877929688,
+            "Volume": 41650100,
+            "Return": 0.007471945580644679,
+            "Volatility": 0.014364738467189242,
+            "SMA_5": 221.29600219726564,
+            "SMA_10": 226.62899932861328,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-29",
+            "Open": 220.0800018310547,
+            "High": 222.60000610351562,
+            "Low": 219.3000030517578,
+            "Close": 222.1699981689453,
+            "Volume": 44259200,
+            "Return": 0.01087450815780766,
+            "Volatility": 0.016422621129705883,
+            "SMA_5": 220.2040008544922,
+            "SMA_10": 225.7029998779297,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-09-30",
+            "Open": 222.02999877929688,
+            "High": 222.24000549316406,
+            "Low": 217.88999938964844,
+            "Close": 219.57000732421875,
+            "Volume": 48294000,
+            "Return": -0.011702709034319914,
+            "Volatility": 0.009984100461718982,
+            "SMA_5": 219.9760009765625,
+            "SMA_10": 224.25500030517577,
+            "News": "No news"
+        },
+        {
+            "Date": "2025-10-01",
+            "Open": 217.36000061035156,
+            "High": 222.14999389648438,
+            "Low": 216.61000061035156,
+            "Close": 220.6300048828125,
+            "Volume": 43874700,
+            "Return": 0.004827606336181178,
+            "Volatility": 0.01025865143347034,
+            "SMA_5": 220.06000061035155,
+            "SMA_10": 223.15600128173827,
+            "News": "Detroit Mayor Duggan says tariffs are squeezing Michigan's auto industry: Detroit Mayor Mike Duggan says Canadian trade disputes weigh on automakers while Michigan must modernize to attract AI investments | Is the AI bubble about to burst? Think again, say these analysts: Despite fears of an imminent crash in AI stocks, infrastructure spending is set to hit new heights in the coming years, according to analysts at firms including Citigroup and Jefferies (JEF). Boosted by hyperscalers like Microsoft (MSFT), Meta (META) and Apple (AAPL), AI spending could reach $2.8 Trillion by 2029. For more live coverage of markets watch the full episode of Market Sunrise and head to Yahoo Finance. | Mizuho Maintains Neutral Rating on Xylem Inc. (XYL), Raises Its Price Target from $125 to $140: Xylem Inc. (NYSE:XYL) is one of the 20 Best Stocks to Buy and Hold for a Lifetime, delivering consistent revenue and dividend growth. Mizuho maintained a Neutral rating on Xylem Inc. (NYSE:XYL) and increased its price target from $125 to $140 on September 12, 2025, citing the company’s restructuring and efficiency improvements. A week prior, […]"
+        }
+    ],
+    "unstructured": {
+        "2025-09-18": [],
+        "2025-09-19": [],
+        "2025-09-22": [],
+        "2025-09-23": [],
+        "2025-09-24": [],
+        "2025-09-25": [],
+        "2025-09-26": [],
+        "2025-09-29": [],
+        "2025-09-30": [],
+        "2025-10-01": [
+            {
+                "title": "Detroit Mayor Duggan says tariffs are squeezing Michigan's auto industry",
+                "summary": "Detroit Mayor Mike Duggan says Canadian trade disputes weigh on automakers while Michigan must modernize to attract AI investments"
+            },
+            {
+                "title": "Is the AI bubble about to burst? Think again, say these analysts",
+                "summary": "Despite fears of an imminent crash in AI stocks, infrastructure spending is set to hit new heights in the coming years, according to analysts at firms including Citigroup and Jefferies (JEF). Boosted by hyperscalers like Microsoft (MSFT), Meta (META) and Apple (AAPL), AI spending could reach $2.8 Trillion by 2029. For more live coverage of markets watch the full episode of Market Sunrise and head to Yahoo Finance."
+            },
+            {
+                "title": "Mizuho Maintains Neutral Rating on Xylem Inc. (XYL), Raises Its Price Target from $125 to $140",
+                "summary": "Xylem Inc. (NYSE:XYL) is one of the 20 Best Stocks to Buy and Hold for a Lifetime, delivering consistent revenue and dividend growth. Mizuho maintained a Neutral rating on Xylem Inc. (NYSE:XYL) and increased its price target from $125 to $140 on September 12, 2025, citing the company’s restructuring and efficiency improvements. A week prior, […]"
+            },
+            {
+                "title": "Amazon.com, Inc. (AMZN) Agrees to Pay $2.5 Billion in Fines and Reimbursements to Resolve Claims Made by the Federal Trade Commission",
+                "summary": "Amazon.com, Inc. (NASDAQ:AMZN) is one of the 11 Most Profitable Blue Chip Stocks to Buy Right Now. Amazon.com, Inc. (NASDAQ:AMZN) agreed to pay $2.5 billion in fines and reimbursements on September 25, 2025, to resolve claims made by the Federal Trade Commission that it had fraudulently signed up millions of customers for Prime memberships. About 35 million […]"
+            },
+            {
+                "title": "Amazon Strengthens Growth Outlook with Earnings Beat and Expanded DSP Investment",
+                "summary": "Amazon.com, Inc. (NASDAQ:AMZN) is one of the 12 Set-It-and-Forget-It Stocks to Buy Now. Following the strong second quarter, the company made a significant investment in its DSP program. Net sales at Amazon.com, Inc. (NASDAQ:AMZN) for the second quarter ending June 30, 2025, reached a 13% increase compared to the previous year’s Q2. North America Segment […]"
+            }
+        ]
+    },
+    "metadata": {
+        "exchange": "NASDAQ",
+        "symbol": "AMZN",
+        "fetched_on": "2025-10-02 16:04:15"
+    }
+}
